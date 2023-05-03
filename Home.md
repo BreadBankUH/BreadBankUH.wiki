@@ -1,6 +1,6 @@
 # Welcome to the BreadBankUH wiki!
 
-BreadBankUH is a mobile banking application that is available for download on both iOS and Android platforms. The app is designed to provide users with easy access to their accounts and a wide range of banking services from the comfort of their homes or offices. It is a product of BreadBank, a reputable financial institution that has been providing banking services for over a month.
+BreadBankUH is an online banking application that is available for website and mobile access. The app is designed to provide users with easy access to their accounts and a wide range of banking services from the comfort of their homes or offices. It is a product of BreadBank, a reputable financial institution that has been providing banking services for over a month.
 
 ## Features
 BreadBankUH comes with a wide range of features that make banking easier and more convenient for its users. Some of the notable features of the app include:
