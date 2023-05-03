@@ -17,14 +17,10 @@ Customization: Users can customize their profiles and settings to suit their pre
 
 ## Contact Us:
 
-Raphael Bumanlag <raphael6@hawaii.edu>
-Robin Dumlao <robinbd@hawaii.edu>
-Christian Reasoner <czr@hawaii.edu>
-Yhanessa Anne Sales <ysales@hawaii.edu>
+Raphael Bumanlag-<raphael6@hawaii.edu>
+Robin Dumlao-<robinbd@hawaii.edu>
+Christian Reasoner-<czr@hawaii.edu>
+Yhanessa Anne Sales-ysales@hawaii.edu>
 
 ## User Guide:
 
-
-
-Conclusion:
-BreadBankUH is a modern and user-friendly banking application that offers users a wide range of features and benefits. It has quickly become a popular choice for individuals and businesses looking for a convenient and reliable banking solution. With its commitment to innovation and customer satisfaction, BreadBankUH is set to revolutionize the banking industry and provide users with an exceptional banking experience.
