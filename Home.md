@@ -27,3 +27,35 @@ Yhanessa Anne Sales <ysales@hawaii.edu>
 
 ## User Guide:
 
+Getting started with our app is easy! Here's a step-by-step guide:
+
+1. Download and install the app on your mobile device.
+2. Log in to your account using your username and password.
+3. View your account balances on the home screen.
+4. Tap on an account to view more details, such as transaction history and available credit.
+5. To transfer funds, go to the "Transfers" section and enter the recipient's information.
+6. To pay bills, go to the "Bills" section and select the bill you want to pay.
+7. Confirm your transactions and enjoy the convenience of managing your finances from anywhere!
+
+## Security Notes and Disclaimers
+
+As a banking application, security is our top priority. We have implemented several measures to protect your personal and financial information, including encryption, authentication, and authorization. We have implemented strict access controls to ensure that only authorized personnel can access your personal and financial information.
+
+Despite these measures, no software can guarantee complete security. Therefore, we recommend that you follow these best practices to further enhance the security of your account:
+
+Use a strong and unique password: Use a password that is at least 8 characters long and includes a mix of uppercase and lowercase letters, numbers, and symbols. Do not use the same password for multiple accounts.
+
+Keep your account information private: Do not share your account information with anyone, including friends, family, or customer support representatives.
+
+Keep your device secure: Use a PIN or password to lock your device when not in use. Install antivirus software and keep it up-to-date. Only download apps from trusted sources.
+
+Caveats and Disclaimers:
+
+We do not provide financial advice or recommendations.
+Our app is intended for personal use only. It should not be used for business or commercial purposes.
+We are not responsible for any unauthorized access to your account resulting from lost or stolen login credentials or other security breaches.
+We reserve the right to modify or discontinue our app at any time without prior notice.
+By using our app, you agree to these security notes, caveats, and disclaimers. If you have any questions or concerns, please contact our support team.
+
+## Copyright
+This software is released under the [MIT License](https://opensource.org/licenses/MIT).
