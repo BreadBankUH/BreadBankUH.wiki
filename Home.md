@@ -32,10 +32,11 @@ Getting started with our app is easy! Here's a step-by-step guide:
 1. Download and install the app on your mobile device.
 2. Log in to your account using your username and password.
 3. View your account balances on the home screen.
-4. Tap on an account to view more details, such as transaction history and available credit.
-5. To transfer funds, go to the "Transfers" section and enter the recipient's information.
-6. To pay bills, go to the "Bills" section and select the bill you want to pay.
-7. Confirm your transactions and enjoy the convenience of managing your finances from anywhere!
+4. To deposit, go to the "Deposit" section.
+5. To withdraw, go to the "Withdraw" section.
+6. To transfer funds, go to the "Transfer Funds" section and enter the recipient's information.
+7. To pay bills, go to the "Pay Bills" section and select the bill you want to pay.
+8. Confirm your transactions and enjoy the convenience of managing your finances from anywhere!
 
 ## Security Notes and Disclaimers
 
