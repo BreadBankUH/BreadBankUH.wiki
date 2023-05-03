@@ -17,10 +17,13 @@ Customization: Users can customize their profiles and settings to suit their pre
 
 ## Contact Us:
 
-Raphael Bumanlag <raphael6@hawaii.edu>/n
-Robin Dumlao <robinbd@hawaii.edu>/n
-Christian Reasoner <czr@hawaii.edu>/n
-Yhanessa Anne Sales <ysales@hawaii.edu>/n
+Raphael Bumanlag <raphael6@hawaii.edu>
+
+Robin Dumlao <robinbd@hawaii.edu>
+
+Christian Reasoner <czr@hawaii.edu>
+
+Yhanessa Anne Sales <ysales@hawaii.edu>
 
 ## User Guide:
 
