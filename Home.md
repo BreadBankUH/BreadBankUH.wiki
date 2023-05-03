@@ -49,7 +49,7 @@ Keep your account information private: Do not share your account information wit
 
 Keep your device secure: Use a PIN or password to lock your device when not in use. Install antivirus software and keep it up-to-date. Only download apps from trusted sources.
 
-Caveats and Disclaimers:
+### Caveats and Disclaimers:
 
 We do not provide financial advice or recommendations.
 Our app is intended for personal use only. It should not be used for business or commercial purposes.
